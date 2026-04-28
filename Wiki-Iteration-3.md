@@ -1,1 +1,1 @@
-Welcome to the Tool-mania wiki!
+Our editing page from iteration 1 to 3 
